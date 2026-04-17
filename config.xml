@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<widget id="com.cordova.loginapp" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>Login App</name>
+    <description>
+        A professional Android login application built with Apache Cordova
+    </description>
+    <author href="https://cordova.apache.org">Cordova Developer</author>
+    <content src="index.html" />
+    <access origin="*" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    <allow-intent href="tel:*" />
+    <allow-intent href="sms:*" />
+    <allow-intent href="mailto:*" />
+    <allow-intent href="geo:*" />
+
+    <!-- Platform-specific preferences -->
+    <platform name="android">
+        <allow-intent href="market:*" />
+        <preference name="LogLevel" value="DEBUG" />
+        <preference name="Orientation" value="portrait" />
+        <preference name="Fullscreen" value="true" />
+    </platform>
+
+    <platform name="ios">
+        <allow-intent href="itms:*" />
+        <allow-intent href="itms-apps:*" />
+        <preference name="AllowInlineMediaPlayback" value="false" />
+    </platform>
+
+    <!-- Core plugins -->
+    <plugin name="cordova-plugin-whitelist" spec="1" />
+    <plugin name="cordova-plugin-splashscreen" spec="~5.0.2" />
+    <plugin name="cordova-plugin-dialogs" spec="~2.0.1" />
+
+    <!-- App icons and splash screens -->
+    <icon src="www/img/logo.png" />
+    <splash src="www/img/splash.png" />
+
+</widget>

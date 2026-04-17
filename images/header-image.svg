@@ -1,0 +1,15 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer circle with solid color -->
+  <circle cx="100" cy="100" r="95" fill="#667eea" stroke="none"/>
+  
+  <!-- Inner white circle for contrast -->
+  <circle cx="100" cy="100" r="85" fill="white" stroke="none"/>
+  
+  <!-- App Logo Text -->
+  <text x="100" y="105" font-size="28" font-weight="bold" text-anchor="middle" fill="#667eea" font-family="Arial, sans-serif">
+    App
+  </text>
+  <text x="100" y="135" font-size="24" font-weight="bold" text-anchor="middle" fill="#667eea" font-family="Arial, sans-serif">
+    Logo
+  </text>
+</svg>

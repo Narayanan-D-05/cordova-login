@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no, width=device-width">
+        <title>User Login</title>
+        <link rel="stylesheet" href="../css/styles.css">
+    </head>
+    <body>
+        <div class="container">
+            <!-- Main Login Container with Flex Layout -->
+            <div class="login-container">
+                
+                <!-- Header Section -->
+                <div class="header-section">
+                    <img src="../images/header-image.svg" alt="App Logo" class="header-image">
+                </div>
+
+                <!-- Title Label -->
+                <div class="title-section">
+                    <h1 class="app-title">Welcome</h1>
+                    <p class="app-subtitle">Login to your account</p>
+                </div>
+
+                <!-- Form Container -->
+                <form class="login-form" id="loginForm">
+                    
+                    <!-- Username Input Group -->
+                    <div class="input-group">
+                        <label for="username" class="input-label">Username</label>
+                        <input 
+                            type="text" 
+                            id="username" 
+                            class="input-field" 
+                            placeholder="Enter your username"
+                            required>
+                    </div>
+
+                    <!-- Password Input Group -->
+                    <div class="input-group">
+                        <label for="password" class="input-label">Password</label>
+                        <input 
+                            type="password" 
+                            id="password" 
+                            class="input-field" 
+                            placeholder="Enter your password"
+                            required>
+                    </div>
+
+                    <!-- Button Container with Grid Layout -->
+                    <div class="button-container">
+                        <button type="submit" class="button submit-button" id="submitBtn">
+                            Submit
+                        </button>
+                        <button type="reset" class="button reset-button" id="resetBtn">
+                            Reset
+                        </button>
+                    </div>
+
+                </form>
+
+                <!-- Footer -->
+                <div class="footer-section">
+                    <p class="footer-text">Don't have an account? <a href="#">Sign Up</a></p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Cordova and Application Scripts -->
+        <script src="cordova.js"></script>
+        <script src="../js/app.js"></script>
+    </body>
+</html>

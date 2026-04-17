@@ -1,0 +1,15 @@
+node_modules/
+platforms/
+plugins/
+.gradle/
+.idea/
+*.apk
+*.aab
+*.keystore
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.env
+dist/
+build/
